@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Emploi du Temps</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    padding:20px;
+}
+
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid black;
+    padding-bottom:10px;
+}
+
+.left, .right{
+    width:25%;
+}
+
+.left img{
+    width:150px;
+}
+
+.right img{
+    width:120px;
+}
+
+.center{
+    text-align:center;
+    width:50%;
+}
+
+.center h2{
+    margin:5px 0;
+    font-size:18px;
+}
+
+.center p{
+    margin:2px;
+    font-size:14px;
+}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+    margin-top:20px;
+}
+
+th, td{
+    border:1px solid black;
+    text-align:center;
+    padding:6px;
+    height:85px;
+    font-size:13px;
+}
+
+th{
+    background:#d9d9d9;
+}
+
+.day{
+    font-weight:bold;
+    width:110px;
+}
+.red{
+    color:red;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:50px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.signature{
+    text-align:center;
+    width:200px;
+}
+
+.signature img{
+    width:120px;
+}
+
+</style>
+
+</head>
+
+<body>
+<!-- HEADER -->
+<div class="header">
+
+    <div class="left">
+        <img src="sign.jpg">
+    </div>
+
+    <div class="center">
+        <h2>الكلية متعددة التخصصات – ورزازات</h2>
+        <p>FACULTÉ POLYDISCIPLINAIRE DE OUARZAZATE</p>
+        <p><strong>Emploi Du Temps « Provisoire » – IAI-S2</strong></p>
+        <p>Année Universitaire 2025-2026</p>
+    </div>
+
+    <div class="right">
+        <img src="logo.jpg">
+    </div>
+
+</div>
+
+
+<table>
+
+<tr>
+<th class="day"></th>
+<th>9h → 10h30</th>
+<th>10h30 → 12h</th>
+<th>12h15 → 13h45</th>
+<th>13h45 → 15h15</th>
+<th>15h30 → 17h</th>
+<th>17h → 18h30</th>
+</tr>
+
+<tr>
+<th class="day">Lundi</th>
+<td>Programmation Python 2<br>Prof</td>
+<td>Algorithmes C2<br>Prof</td>
+<td></td>
+<td>Algorithmes C2<br><span class="red">TD/TP</span></td>
+<td></td>
+<td>Python 2<br><span class="red">TD/TP</span></td>
+</tr>
+
+<tr>
+<th class="day">Mardi</th>
+<td></td>
+<td></td>
+<td>Digital Skills & IA</td>
+<td>Digital Skills & IA</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<th class="day">Mercredi</th>
+<td></td>
+<td></td>
+<td></td>
+<td>Algo C2<br><span class="red">TD/TP</span></td>
+<td>Algèbre 2</td>
+<td>Analyse 2</td>
+</tr>
+
+<tr>
+<th class="day">Jeudi</th>
+<td>Traitement du Signal</td>
+<td>Traitement du Signal</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<th class="day">Vendredi</th>
+<td>Algèbre 2</td>
+<td>Analyse 2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<th class="day">Samedi</th>
+<td></td>
+<td></td>
+<td></td>
+<td>Programmation Web 1</td>
+<td>Programmation Web 1</td>
+<td><>Programation web TD/TP</td>
+</tr>
+
+</table>
+<div class="footer">
+
+    <div></div>
+
+    <div class="signature">
+        <p>Signature</p>
+        <img src="sign.jpg">
+    </div>
+</div>
+</body>
+</html>
